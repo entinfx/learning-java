@@ -9,5 +9,9 @@ public class Car {
 	Driver driver = new Driver();
 	
 	System.out.println("I'm driving!");
+
+	for (String arg : args) {
+	    System.out.println("Value: " + arg);
+	}
     }
 }
