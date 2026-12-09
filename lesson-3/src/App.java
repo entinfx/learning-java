@@ -25,18 +25,21 @@ public class App {
     }
 
     // Type Conversion Table (rows - source, columns - destination)
+    //
     // I - Implicit
     // E - Explicit
     // X - Impossible
     // T - Same type (no conversion required)
     //
+    // Ranges: Boolean -> Byte -> Short -> Char* -> Int -> Long -> Float -> Double
+    //
     //          Byte Short Char Int Long Float Double Boolean
     // Byte:    T    I     I    I   I    I     I      X
     // Short:   E    T     E    I   I    I     I      X
     // Char:    E    E     T    I   I    I     I      X
-    // Int:     E    E     E    T   I                 X
-    // Long:                        T                 X
-    // Float:                            T            X
-    // Double:                                 T      X
-    // Boolean: X   X      X    X   X    X     X      T
+    // Int:     E    E     E    T   I    I     I      X
+    // Long:    E    E     E    E   T    I     I      X
+    // Float:   E    E     E    E   E    T     I      X
+    // Double:  E    E     E    E   E    E     T      X
+    // Boolean: X    X     X    X   X    X     X      T
 }
