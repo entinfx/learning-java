@@ -10,6 +10,8 @@ public class App {
         float h = 10.0f;
         double i = 10.0;
 
+        var inferredString = "I'm a string!";
+
         System.out.println("Primitives: " + a + '\n'
                 + b + '\n'
                 + c + '\n'
@@ -18,6 +20,23 @@ public class App {
                 + f + '\n'
                 + g + '\n'
                 + h + '\n'
-                + i);
+                + i + '\n'
+                + inferredString);
     }
+
+    // Type Conversion Table (rows - source, columns - destination)
+    // I - Implicit
+    // E - Explicit
+    // X - Impossible
+    // T - Same type (no conversion required)
+    //
+    //          Byte Short Char Int Long Float Double Boolean
+    // Byte:    T    I     I    I   I    I     I      X
+    // Short:   E    T     E    I   I    I     I      X
+    // Char:    E    E     T    I   I    I     I      X
+    // Int:     E    E     E    T   I                 X
+    // Long:                        T                 X
+    // Float:                            T            X
+    // Double:                                 T      X
+    // Boolean: X   X      X    X   X    X     X      T
 }
