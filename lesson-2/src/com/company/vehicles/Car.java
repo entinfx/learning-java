@@ -10,8 +10,14 @@ public class Car {
 
     	System.out.println("I'm driving!");
 
+        // Arguments
+        System.out.println("Arguments: ");
+
     	for (String arg : args) {
     	    System.out.println("Value: " + arg);
     	}
+
+        // System properties
+        System.out.println(System.getProperties());
     }
 }
