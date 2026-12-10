@@ -13,19 +13,82 @@ public class App {
         var inferredString = "I'm a string!";
 
         System.out.println("Primitives: " + a + '\n'
-                + b + '\n'
-                + c + '\n'
-                + d + '\n'
-                + e + '\n'
-                + f + '\n'
-                + g + '\n'
-                + h + '\n'
-                + i + '\n'
-                + inferredString);
+                                          + b + '\n'
+                                          + c + '\n'
+                                          + d + '\n'
+                                          + e + '\n'
+                                          + f + '\n'
+                                          + g + '\n'
+                                          + h + '\n'
+                                          + i + '\n'
+                                          + inferredString);
+
+        /* Casting methods chain */
+        // Widening
+
+        byte x = 120;
+
+        double wideningResult = floatToDouble(longToFloat(intToLong(charToInt(byteToChar(x)))));
+        System.out.println("Result of widening casting chain: " + wideningResult);
+
+        // Narrowing
+
+        double y = 121.0;
+
+        char narrowingResult = intToChar(longToInt(floatToLong(doubleToFloat(y))));
+        System.out.println("Result of narrowing casting chain: " + narrowingResult);
     }
 
-    // Type Conversion Table (rows - source, columns - destination)
-    //
+    /* Widening casting methods - explicit casting b/c char is unsigned */
+    static char byteToChar(byte source) {
+        return (char) source;
+    }
+
+    /* Widening casting methods - implicit casting */
+    static int charToInt(char source) {
+        int result = source;
+        return result;
+    }
+
+    static long intToLong(int source) {
+        long result = source;
+        return result;
+    }
+
+    static float longToFloat(long source) {
+        float result = source;
+        return result;
+    }
+
+    static double floatToDouble(float source) {
+        double result = source;
+        return result;
+    }
+
+    /* Narrowing casting methods - explicit casting */
+    static float doubleToFloat(double source) {
+        float result = (float) source;
+        return result;
+    }
+
+    static long floatToLong(float source) {
+        long result = (long) source;
+        return result;
+    }
+
+    static int longToInt(long source) {
+        int result = (int) source;
+        return result;
+    }
+
+    static char intToChar(int source) {
+        char result = (char) source;
+        return result;
+    }
+
+
+    /* Type Conversion Table (rows - source, columns - destination) */
+
     // I - Implicit
     // E - Explicit
     // X - Impossible
