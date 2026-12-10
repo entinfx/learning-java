@@ -34,7 +34,7 @@ public class App {
     // Ranges: Boolean -> Byte -> Short -> Char* -> Int -> Long -> Float -> Double
     //
     //          Byte Short Char Int Long Float Double Boolean
-    // Byte:    T    I     I    I   I    I     I      X
+    // Byte:    T    I     E    I   I    I     I      X
     // Short:   E    T     E    I   I    I     I      X
     // Char:    E    E     T    I   I    I     I      X
     // Int:     E    E     E    T   I    I     I      X
