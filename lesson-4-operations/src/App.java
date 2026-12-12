@@ -6,16 +6,22 @@ public class App {
         System.out.println("yo");
 
         /* Check if the number is even */
-        even();
+//        even();
 
         /* Find average of numbers */
-        average(args);
+//        average(args);
 
         /* Check if number is in range of 0..<10 */
-        checkRange();
+//        checkRange();
+
+        /* Multiples of 5 */
+//        multiplesOf5();
+
+        /* 5 characters with a for-loop */
+        charLoop();
 
         /* Days of the week from user input */
-        weekdays();
+//        weekdays();
     }
 
     static void even() {
@@ -113,5 +119,23 @@ public class App {
         }
 
         scanner.close();
+    }
+
+    static void multiplesOf5() {
+        int i = 0;
+
+        do {
+            i += 5;
+
+            if (i % 5 == 0) {
+                System.out.println(i);
+            }
+        } while (i < 100);
+    }
+
+    static void charLoop() {
+        for (char c = 'h'; c < 'h' + 5; c++) {
+            System.out.println(c);
+        }
     }
 }
