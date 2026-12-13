@@ -18,10 +18,13 @@ public class App {
 //        multiplesOf5();
 
         /* 5 characters with a for-loop */
-        charLoop();
+//        charLoop();
 
         /* Days of the week from user input */
 //        weekdays();
+
+        /* Countdown */
+        countdown();
     }
 
     static void even() {
@@ -137,5 +140,36 @@ public class App {
         for (char c = 'h'; c < 'h' + 5; c++) {
             System.out.println(c);
         }
+    }
+
+    static void countdown() {
+        Scanner scanner = new Scanner(System.in);
+        int count = 0;
+        int sum = 0;
+
+        System.out.println("How many numbers are you going to enter?");
+
+        if (scanner.hasNextInt()) {
+            count = scanner.nextInt();
+
+            for (int i = 1; i <= count; i++) {
+                System.out.println("Enter a number to add: ");
+
+                if (scanner.hasNextInt()) {
+                    sum += scanner.nextInt();
+                    System.out.println("Steps left: " + (count - i) + " current sum: " + sum);
+                } else {
+                    System.out.println("Error: You didn't enter an integer :(");
+                    scanner.close();
+                    return;
+                }
+            }
+        } else {
+            System.out.println("Error: You didn't enter an integer :(");
+            scanner.close();
+            return;
+        }
+
+        scanner.close();
     }
 }
