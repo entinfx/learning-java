@@ -24,7 +24,10 @@ public class App {
 //        weekdays();
 
         /* Countdown */
-        countdown();
+//        countdown();
+
+        /* Discount eligibility */
+        eligibility();
     }
 
     static void even() {
@@ -169,6 +172,39 @@ public class App {
             scanner.close();
             return;
         }
+
+        scanner.close();
+    }
+
+    static void eligibility() {
+        Scanner scanner = new Scanner(System.in);
+
+        int age;
+        int purchaseAmount;
+
+        System.out.println("Please enter your age (integer): ");
+
+        if (scanner.hasNext()) {
+            age = scanner.nextInt();
+        } else {
+            System.out.println("Error: You didn't enter an integer :(");
+            scanner.close();
+            return;
+        }
+
+        System.out.println("Please enter your purchase amount in USD (integer): ");
+
+        if (scanner.hasNext()) {
+            purchaseAmount = scanner.nextInt();
+        } else {
+            System.out.println("Error: You didn't enter an integer :(");
+            scanner.close();
+            return;
+        }
+
+        boolean eligible = (age >= 65 || age <= 12) && purchaseAmount >= 1000;
+        System.out.println("Your age is " + age + " and your purchase amount is $" + purchaseAmount +
+                ". You are " + (eligible ? "eligible" : "not eligible") + " for a discount.");
 
         scanner.close();
     }
