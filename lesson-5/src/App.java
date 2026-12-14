@@ -8,7 +8,10 @@ public class App {
 //        weekdays();
 
         /* Lines with a while loop */
-        whileLoop();
+//        whileLoop();
+
+        /* Bulbs with menu */
+        bulbsMenu();
     }
 
     static void weekdays() {
@@ -56,6 +59,74 @@ public class App {
 
         while (++counter <= 10) {
             System.out.println("Task " + counter);
+        }
+    }
+
+    static void bulbsMenu() {
+        int demoLength = 16;
+
+        int lights = (int)(Math.random() * (double)Integer.MAX_VALUE);
+        int lightsRunning = lights << 1;
+
+        Scanner scanner = new Scanner(System.in);
+
+        while (true) {
+            System.out.println("\nEnter number 1-4 (1 - blink, 2 - check 1st light, 3 - running lights, 4 - print lights).");
+            System.out.println("Enter any other number to exit.");
+
+            if (scanner.hasNextInt()) {
+                int userInput = scanner.nextInt();
+
+                switch (userInput) {
+                    case 1:
+                        // Blinking
+                        System.out.println("\nLights blinking:");
+
+                        for (int i = 0; i < demoLength; i++) {
+                            lights = ~lights;
+                            String lightsBlinkBinary = String.format("%32s", Integer.toBinaryString(lights)).replace(' ', '0');
+                            System.out.println(lightsBlinkBinary);
+                        }
+
+                        break;
+                    case 2:
+                        // Is the first light on?
+                        boolean firstLampOn = (lights & 0b10000000_00000000_00000000_00000000) != 0;
+                        System.out.println("Is the first light on? " + (firstLampOn ? "-Yes" : "-No"));
+                        break;
+                    case 3:
+                        // Running
+                        System.out.println("\nLights running:");
+
+                        for (int i = 0; i < demoLength; i++) {
+                            // Is the first light on?
+                            boolean firstLightOn = (lights & 0b10000000_00000000_00000000_00000000) != 0;
+
+                            // Using "firstLightOn" to have them "running" in a loop w/o turning them all into zeros eventually from
+                            // shifting in one direction:
+                            lights |= firstLightOn ? 0b1 : 0b0;
+                            lights <<= 1;
+
+                            String lightsRunningBinary = String.format("%32s", Integer.toBinaryString(lights)).replace(' ', '0');
+                            System.out.println(lightsRunningBinary);
+                        }
+
+                        break;
+                    case 4:
+                        // Print current state of lights
+                        String lightsBinary = String.format("%32s", Integer.toBinaryString(lights)).replace(' ', '0');
+                        System.out.println(lightsBinary);
+
+                        break;
+                    default:
+                        scanner.close();
+                        return;
+                }
+            } else {
+                System.out.println("Error: You didn't enter an integer :(");
+                scanner.close();
+                return;
+            }
         }
     }
 }
