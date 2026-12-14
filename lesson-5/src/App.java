@@ -17,7 +17,10 @@ public class App {
 //        factorialFor();
 
         /* Odd/even numbers with 'continue' */
-        isOddContinue();
+//        isOddContinue();
+
+        /* Check primality */
+        isNotPrime();
     }
 
     static void weekdays() {
@@ -155,5 +158,18 @@ public class App {
 
             System.out.println(i + " is odd.");
         }
+    }
+
+    static void isNotPrime() {
+        int n = (int)(Math.random() * 256.0);
+
+        for (int i = 2; i < n; i++) {
+            if (n % i == 0) {
+                System.out.println(n + " is not prime (divisible by " + i + ")");
+                return;
+            }
+        }
+
+        System.out.println(n + " is prime!");
     }
 }
