@@ -1,4 +1,3 @@
-import java.io.IOException;
 import java.util.Scanner;
 
 public class App {
@@ -27,7 +26,10 @@ public class App {
 //        countdown();
 
         /* Discount eligibility */
-        eligibility();
+//        eligibility();
+
+        /* Smallest by absolute value */
+        minimumAbsolute();
     }
 
     static void even() {
@@ -208,4 +210,35 @@ public class App {
 
         scanner.close();
     }
+
+    static void minimumAbsolute() {
+        Scanner scanner = new Scanner(System.in);
+
+        int userInputCount = 3;
+        double[] userInputAbsolute = new double[userInputCount];
+
+        System.out.println("Enter " + userInputCount + " real numbers (press ENTER after each): ");
+
+        for (int i = 0; i < userInputCount; i++) {
+            if (scanner.hasNextDouble()) {
+                double userInput = scanner.nextDouble();
+                userInputAbsolute[i] = userInput < 0 ? -userInput : userInput;
+            } else {
+                System.out.println("Error: You didn't enter a double :(");
+                scanner.close();
+                return;
+            }
+        }
+
+        double minimum = userInputAbsolute[0];
+
+        for (double i : userInputAbsolute) {
+            minimum = i < minimum ? i : minimum;
+        }
+
+        System.out.println("The minimum absolute value is " + minimum);
+
+        scanner.close();
+    }
+
 }
