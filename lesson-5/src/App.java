@@ -11,7 +11,10 @@ public class App {
 //        whileLoop();
 
         /* Bulbs with menu */
-        bulbsMenu();
+//        bulbsMenu();
+
+        /* Factorial with a for-loop */
+        factorialFor();
     }
 
     static void weekdays() {
@@ -128,5 +131,16 @@ public class App {
                 return;
             }
         }
+    }
+
+    static void factorialFor() {
+        int n = (int)(Math.random() * 6.0);
+        int factorial = 1;
+
+        for (int i = 1; i <= n; i++) {
+            factorial *= i;
+        }
+
+        System.out.println("Factorial of " + n + " is " + factorial);
     }
 }
