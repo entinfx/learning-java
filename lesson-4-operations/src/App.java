@@ -247,7 +247,7 @@ public class App {
     static void bulbs() {
         int demoLength = 16;
 
-        int lights = 0b10011000_10101000_00111010_00100011;
+        int lights = (int)(Math.random() * (double)Integer.MAX_VALUE);
         int lightsRunning = lights << 1;
 
         // Blinking
