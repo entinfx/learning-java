@@ -20,7 +20,10 @@ public class App {
 //        isOddContinue();
 
         /* Check primality */
-        isNotPrime();
+//        isNotPrime();
+
+        /* System.exit() */
+        gracefulExit();
     }
 
     static void weekdays() {
@@ -171,5 +174,26 @@ public class App {
         }
 
         System.out.println(n + " is prime!");
+    }
+
+    static void gracefulExit() {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("Enter a positive number: ");
+
+        if (scanner.hasNextInt()) {
+            int userInput = scanner.nextInt();
+
+            if (userInput < 0) {
+                System.out.println("Error: The number must be positive!");
+                System.exit(1);
+            } else {
+                System.out.println("Square root of " + userInput + " is " + Math.sqrt(userInput));
+            }
+        } else {
+            System.out.println("Error: You didn't enter an integer :(");
+            scanner.close();
+            return;
+        }
     }
 }
