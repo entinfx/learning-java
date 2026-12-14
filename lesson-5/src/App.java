@@ -14,7 +14,10 @@ public class App {
 //        bulbsMenu();
 
         /* Factorial with a for-loop */
-        factorialFor();
+//        factorialFor();
+
+        /* Odd/even numbers with 'continue' */
+        isOddContinue();
     }
 
     static void weekdays() {
@@ -142,5 +145,15 @@ public class App {
         }
 
         System.out.println("Factorial of " + n + " is " + factorial);
+    }
+
+    static void isOddContinue() {
+        for (int i = 1; i <= 20; i++) {
+            if (i % 2 == 0) {
+                continue;
+            }
+
+            System.out.println(i + " is odd.");
+        }
     }
 }
