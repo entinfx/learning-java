@@ -29,7 +29,10 @@ public class App {
 //        eligibility();
 
         /* Smallest by absolute value */
-        minimumAbsolute();
+//        minimumAbsolute();
+
+        /* Bulbs */
+        bulbs();
     }
 
     static void even() {
@@ -239,6 +242,38 @@ public class App {
         System.out.println("The minimum absolute value is " + minimum);
 
         scanner.close();
+    }
+
+    static void bulbs() {
+        int demoLength = 16;
+
+        int lights = 0b10011000_10101000_00111010_00100011;
+        int lightsRunning = lights << 1;
+
+        // Blinking
+        System.out.println("\nLights blinking:");
+
+        for (int i = 0; i < demoLength; i++) {
+            lights = ~lights;
+            String lightsBlinkBinary = String.format("%32s", Integer.toBinaryString(lights)).replace(' ', '0');
+            System.out.println(lightsBlinkBinary);
+        }
+
+        // Running
+        System.out.println("\nLights running:");
+
+        for (int i = 0; i < demoLength; i++) {
+            // Is the first lamp on?
+            boolean firstLampOn = (lights & 0b10000000_00000000_00000000_00000000) != 0;
+
+            // Using "firstLampOn" to have them "running" in a loop w/o turning them all into zeros eventually from
+            // shifting in one direction:
+            lights |= firstLampOn ? 0b1 : 0b0;
+            lights <<= 1;
+
+            String lightsRunningBinary = String.format("%32s", Integer.toBinaryString(lights)).replace(' ', '0');
+            System.out.println(lightsRunningBinary);
+        }
     }
 
 }
