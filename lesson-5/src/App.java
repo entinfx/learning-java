@@ -23,7 +23,10 @@ public class App {
 //        isNotPrime();
 
         /* System.exit() */
-        gracefulExit();
+//        gracefulExit();
+
+        /* Array search with break */
+        arraySearchBreak();
     }
 
     static void weekdays() {
@@ -194,6 +197,24 @@ public class App {
             System.out.println("Error: You didn't enter an integer :(");
             scanner.close();
             return;
+        }
+    }
+
+    static void arraySearchBreak() {
+        int[] array = { 14, 1, 9, 5, 2, 12, 18 };
+        int target = 30;
+        boolean targetFound = false;
+
+        block: {
+            for (int i = 0; i < array.length; i++) {
+                if (array[i] == target) {
+                    System.out.println(target + " has been found at index " + i + ".");
+                    targetFound = true;
+                    break block;
+                }
+            }
+
+            System.out.println(target + " has not been not found.");
         }
     }
 }
