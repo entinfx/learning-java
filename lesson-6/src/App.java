@@ -67,6 +67,12 @@ public class App {
 
         /* Running light with System.arraycopy() */
         lightsRunning();
+
+        /* Binary search */
+        binarySearch();
+
+        /* Copying part of an array with System.arraycopy() */
+        arraycopyDemo();
     }
 
     static void maxMin() {
@@ -104,6 +110,7 @@ public class App {
         }
     }
 
+    // FIXME: Could be improved
     static void lightsRunning() {
         int demoLength = 8;
         int lightsLength = 8;
@@ -120,5 +127,49 @@ public class App {
             System.arraycopy(new boolean[]{false}, 0, lights, i, 1);
             System.out.println(Arrays.toString(lights));
         }
+    }
+
+    static void binarySearch() {
+        int[] numbers = {11, 61, 45, 3, 13, 91, 1, 38, 40, 88, 19};
+        int target = 45;
+        int fakeTarget = 100;
+
+        System.out.println("\nArray before sorting:");
+        System.out.println(Arrays.toString(numbers));
+
+        Arrays.sort(numbers);
+
+        int position = Arrays.binarySearch(numbers, target);
+        int fakePosition = Arrays.binarySearch(numbers, fakeTarget);
+
+        System.out.println("\nFound " + target + " at index " + position + " in array:");
+        System.out.println(Arrays.toString(numbers));
+
+        System.out.println("\nFound " + fakeTarget + " at index " + fakePosition + " in array:");
+        System.out.println(Arrays.toString(numbers));
+
+        // The position returned is -12, because the array contains 11 numbers, largest one being 91. 100 isn't
+        // present in the array but if it was, it would take the last position at index 11.
+        // The formula for the index of an alement that doesn't exist is its -insertionIndex - 1,
+        // therefore -11 - 1 = -12.
+    }
+
+    static void arraycopyDemo() {
+        int numbersLength = 10;
+        int[] numbers = new int[numbersLength];
+
+        for (int i = 0; i < numbersLength; i++) {
+            numbers[i] = i + 1;
+        }
+
+        System.out.println("\nNumbers array before System.arraycopy():");
+        System.out.println(Arrays.toString(numbers));
+
+        int newNumbersLength = 5;
+        int[] newNumbers = new int[newNumbersLength];
+        System.arraycopy(numbers, 2, newNumbers, 0, newNumbersLength);
+
+        System.out.println("\nNumbers array after System.arraycopy():");
+        System.out.println(Arrays.toString(newNumbers));
     }
 }
