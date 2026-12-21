@@ -39,26 +39,13 @@ public class App {
             input = scanner.nextInt();
 
             switch (input) {
-                case 1:
-                    System.out.println("Day " + input + " is Monday.");
-                    break;
-                case 2:
-                    System.out.println("Day " + input + " is Tuesday.");
-                    break;
-                case 3:
-                    System.out.println("Day " + input + " is Wednesday.");
-                    break;
-                case 4:
-                    System.out.println("Day " + input + " is Thursday.");
-                    break;
-                case 5:
-                    System.out.println("Day " + input + " is Friday.");
-                    break;
-                case 6, 7:
-                    System.out.println("Day " + input + " is the weekend!");
-                    break;
-                default:
-                    System.out.println("Day " + input + " is invalid!");
+                case 1 -> System.out.println("Day " + input + " is Monday.");
+                case 2 -> System.out.println("Day " + input + " is Tuesday.");
+                case 3 -> System.out.println("Day " + input + " is Wednesday.");
+                case 4 -> System.out.println("Day " + input + " is Thursday.");
+                case 5 -> System.out.println("Day " + input + " is Friday.");
+                case 6, 7 -> System.out.println("Day " + input + " is the weekend!");
+                default -> System.out.println("Day " + input + " is invalid!");
             }
         } else {
             System.out.println("Error: You didn't enter an integer :(");
