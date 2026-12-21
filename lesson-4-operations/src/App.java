@@ -5,7 +5,7 @@ public class App {
         System.out.println("yo");
 
         /* Check if the number is even */
-//        even();
+        even();
 
         /* Find average of numbers */
 //        average(args);
@@ -32,7 +32,7 @@ public class App {
 //        minimumAbsolute();
 
         /* Bulbs */
-        bulbs();
+//        bulbs();
     }
 
     static void even() {
@@ -44,7 +44,7 @@ public class App {
         if (scanner.hasNextInt()) {
             input = scanner.nextInt();
 
-            if (input % 2 == 0) {
+            if ((input & 1) == 0) {
                 System.out.println(input + " is even.");
             } else {
                 System.out.println(input + " is odd.");
