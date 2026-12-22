@@ -1,14 +1,6 @@
-public class Master {
-    private String firstName;
-    private String lastName;
-    private String department;
-    private double gpa;
-
+public class Master extends Bachelor {
     public Master(String firstName, String lastName, String department, double gpa) {
-        this.firstName = firstName;
-        this.lastName = lastName;
-        this.department = department;
-        this.gpa = gpa;
+        super(firstName, lastName, department, gpa);
     }
 
     public double withdrawScholarship() {

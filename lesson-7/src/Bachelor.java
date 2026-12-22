@@ -1,8 +1,8 @@
 public class Bachelor {
-    private String firstName;
-    private String lastName;
-    private String department;
-    private double gpa;
+    protected String firstName;
+    protected String lastName;
+    protected String department;
+    protected double gpa;
 
     public Bachelor(String firstName, String lastName, String department, double gpa) {
         this.firstName = firstName;

@@ -1,6 +1,8 @@
+package com.company;
+
 public class Person {
-    private String fullName;
-    private int age;
+    protected String fullName;
+    protected int age;
 
     public Person() {
         this.fullName = "N/A";
