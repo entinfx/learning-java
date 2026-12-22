@@ -6,14 +6,12 @@ public class App {
     }
 
     static int printRange(int rangeStart, int rangeEnd) {
+        System.out.println(rangeStart);
+
         if (rangeStart < rangeEnd) {
-            System.out.println(rangeStart);
             printRange(++rangeStart, rangeEnd);
         } else if (rangeStart > rangeEnd) {
-            System.out.println(rangeStart);
             printRange(--rangeStart, rangeEnd);
-        } else {
-            System.out.println(rangeStart);
         }
 
         return rangeStart;
