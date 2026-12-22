@@ -3,14 +3,6 @@ public class Matrix {
     private int height;
     private int width;
 
-    public int getHeight() {
-        return this.height;
-    }
-
-    public int getWidth() {
-        return this.width;
-    }
-
     public Matrix(int height, int width) {
         this.matrix = new double[height][width];
         this.height = height;
@@ -23,19 +15,27 @@ public class Matrix {
         }
     }
 
-    public addMatrix(Matrix matrix) {
+    public int getHeight() {
+        return this.height;
+    }
+
+    public int getWidth() {
+        return this.width;
+    }
+
+    public void addMatrix(Matrix matrix) {
         if (this.matrix != null && matrix != null) {
-            if (this.matrix.height == matrix.getHeight() && this.matrix.width == matrix.getWidth()) {
+            if (this.height == matrix.getHeight() && this.width == matrix.getWidth()) {
                 for (int row = 0; row < this.height; row++) {
                     for (int col = 0; col < this.width; col++) {
-                        this.matrix[row][col] += matrix[row][col];
+                        this.matrix[row][col] += matrix.matrix[row][col];
                     }
                 }
             }
         }
     }
 
-    public multiply(double number) {
+    public void multiply(double number) {
         if (this.matrix != null) {
             for (int row = 0; row < this.height; row++) {
                 for (int col = 0; col < this.width; col++) {
