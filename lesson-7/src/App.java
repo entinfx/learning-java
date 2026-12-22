@@ -18,14 +18,32 @@ public class App {
 //        phone2.receiveCall("Pam", "+44 3412 781220");
 
         /* Person class */
-        Person person0 = new Person();
-        Person person1 = new Person("Michael Scott", 44);
+//        Person person0 = new Person();
+//        Person person1 = new Person("Michael Scott", 44);
+//
+//        person0.move();
+//        person0.talk();
+//
+//        person1.move();
+//        person1.talk();
 
-        person0.move();
-        person0.talk();
+        /* Matrix class */
+        Matrix matrix0 = new Matrix(4, 4);
+        Matrix matrix1 = new Matrix(4, 4);
 
-        person1.move();
-        person1.talk();
+        System.out.println("Matrix 0:");
+        matrix0.print();
+
+        System.out.println("\nMatrix 1:");
+        matrix1.print();
+
+        System.out.println("\nMatrix 0 multiplied by 'double':");
+        matrix0.multiply(10.0);
+        matrix0.print();
+
+        System.out.println("\nMatrix 0 multiplied by 'Matrix':");
+        matrix0.multiply(matrix1);
+        matrix0.print();
 
         /* Print number range recursively */
 //        printRange(0, 9);
