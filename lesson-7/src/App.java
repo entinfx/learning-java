@@ -28,22 +28,46 @@ public class App {
 //        person1.talk();
 
         /* Matrix class */
-        Matrix matrix0 = new Matrix(4, 4);
-        Matrix matrix1 = new Matrix(4, 4);
+//        Matrix matrix0 = new Matrix(4, 4);
+//        Matrix matrix1 = new Matrix(4, 4);
+//
+//        System.out.println("Matrix 0:");
+//        matrix0.print();
+//
+//        System.out.println("\nMatrix 1:");
+//        matrix1.print();
+//
+//        System.out.println("\nMatrix 0 multiplied by 'double':");
+//        matrix0.multiply(10.0);
+//        matrix0.print();
+//
+//        System.out.println("\nMatrix 0 multiplied by 'Matrix':");
+//        matrix0.multiply(matrix1);
+//        matrix0.print();
 
-        System.out.println("Matrix 0:");
-        matrix0.print();
+        /* Library readers */
+        LibraryPatron[] libraryPatrons = {
+            new LibraryPatron(),
+            new LibraryPatron("Jim Halpert", "History", "October 20, 1978", "+44 2500 118719", 18),
+            new LibraryPatron("Pam Beesly", "Fantasy", "March 25, 1979", "+44 2500 844309", 19),
+        };
 
-        System.out.println("\nMatrix 1:");
-        matrix1.print();
+        Book books[] = {
+                new Book("Ready Player One", "Ernest Cline"),
+                new Book("Nineteen Eighty-Four", "George Orwell")
+        };
 
-        System.out.println("\nMatrix 0 multiplied by 'double':");
-        matrix0.multiply(10.0);
-        matrix0.print();
+        for (LibraryPatron patron : libraryPatrons) {
+            patron.checkOut();
+            patron.checkOut(2);
+            patron.checkOut("Ready Player One", "Nineteen Eighty-Four");
+            patron.checkOut(books);
 
-        System.out.println("\nMatrix 0 multiplied by 'Matrix':");
-        matrix0.multiply(matrix1);
-        matrix0.print();
+            patron.checkIn();
+            patron.checkIn(2);
+            patron.checkIn("Ready Player One", "Nineteen Eighty-Four");
+            patron.checkIn(books);
+        }
 
         /* Print number range recursively */
 //        printRange(0, 9);
