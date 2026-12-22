@@ -1,5 +1,3 @@
-import com.company.Person;
-
 public class App {
     static void main() {
         /* Phone class */
@@ -46,32 +44,42 @@ public class App {
 //        matrix0.print();
 
         /* Library readers */
-        LibraryPatron[] libraryPatrons = {
-            new LibraryPatron(),
-            new LibraryPatron("Jim Halpert", "History", "October 20, 1978", "+44 2500 118719", 18),
-            new LibraryPatron("Pam Beesly", "Fantasy", "March 25, 1979", "+44 2500 844309", 19),
-        };
-
-        Book books[] = {
-                new Book("Ready Player One", "Ernest Cline"),
-                new Book("Nineteen Eighty-Four", "George Orwell")
-        };
-
-        for (LibraryPatron patron : libraryPatrons) {
-            patron.checkOut();
-            patron.checkOut(2);
-            patron.checkOut("Ready Player One", "Nineteen Eighty-Four");
-            patron.checkOut(books);
-
-            patron.checkIn();
-            patron.checkIn(2);
-            patron.checkIn("Ready Player One", "Nineteen Eighty-Four");
-            patron.checkIn(books);
-        }
+//        LibraryPatron[] libraryPatrons = {
+//            new LibraryPatron(),
+//            new LibraryPatron("Jim Halpert", "History", "October 20, 1978", "+44 2500 118719", 18),
+//            new LibraryPatron("Pam Beesly", "Fantasy", "March 25, 1979", "+44 2500 844309", 19),
+//        };
+//
+//        Book books[] = {
+//                new Book("Ready Player One", "Ernest Cline"),
+//                new Book("Nineteen Eighty-Four", "George Orwell")
+//        };
+//
+//        for (LibraryPatron patron : libraryPatrons) {
+//            patron.checkOut();
+//            patron.checkOut(2);
+//            patron.checkOut("Ready Player One", "Nineteen Eighty-Four");
+//            patron.checkOut(books);
+//
+//            patron.checkIn();
+//            patron.checkIn(2);
+//            patron.checkIn("Ready Player One", "Nineteen Eighty-Four");
+//            patron.checkIn(books);
+//        }
 
         /* Print number range recursively */
 //        printRange(0, 9);
 //        printRange(9, 0);
+
+        /* Inheritance: Bachelor and Master */
+        Student students[] = {
+                new Student("Britta", "Perry", "Psychology", 3.1),
+                new Master("Jeff", "Winger", "Law", 3.4)
+        };
+
+        for (Student student : students) {
+            student.withdrawScholarship();
+        }
     }
 
     static int printRange(int rangeStart, int rangeEnd) {

@@ -1,10 +1,10 @@
-public class Bachelor {
+public class Student {
     protected String firstName;
     protected String lastName;
     protected String department;
     protected double gpa;
 
-    public Bachelor(String firstName, String lastName, String department, double gpa) {
+    public Student(String firstName, String lastName, String department, double gpa) {
         this.firstName = firstName;
         this.lastName = lastName;
         this.department = department;
@@ -12,7 +12,7 @@ public class Bachelor {
     }
 
     public double withdrawScholarship() {
-        if (this.gpa <= 5.0) {
+        if (this.gpa <= 3.5) {
             System.out.println(1900);
             return 1900;
         } else {
