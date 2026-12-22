@@ -10,9 +10,10 @@ public class Phone {
     }
 
     public Phone(String number, String model) {
+        this();
+
         this.number = number;
         this.model = model;
-        this.weight = 0.0;
     }
 
     public Phone(String number, String model, double weight) {
@@ -27,15 +28,43 @@ public class Phone {
         return this.number;
     }
 
+    public String getModel() {
+        System.out.println(this.model);
+
+        return this.model;
+    }
+
+    public double getWeight() {
+        System.out.println(this.weight);
+
+        return this.weight;
+    }
+
+    public void setNumber(String number) {
+        this.number = number;
+    }
+
+    public void setModel(String model) {
+        this.model = model;
+    }
+
+    public void setWeight(double weight) {
+        this.weight = weight;
+    }
+
     public void receiveCall(String name) {
         System.out.println("Phone with number " + this.number + " received a call from " + name);
     }
 
     public void receiveCall(String name, String number) {
-        System.out.println("Phone with number " + this.number + " received a call from " + name + " (" + number);
+        System.out.println("Phone with number " + this.number + " received a call from " + name + " (" + number + ")");
     }
 
-    public void sendMessage(String... messages) {
-        //
+    public void sendMessages(String... messages) {
+        System.out.println("Phone with number " + this.number + " sent messages:");
+
+        for (String message : messages) {
+            System.out.println(message);
+        }
     }
 }
