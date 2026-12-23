@@ -1,3 +1,7 @@
+import com.company.vehicles.*;
+import com.company.parts.*;
+import com.company.occupations.*;
+
 public class App {
     static void main() {
         /* Phone class */
@@ -72,14 +76,26 @@ public class App {
 //        printRange(9, 0);
 
         /* Inheritance: Bachelor and Master */
-        Student students[] = {
-                new Student("Britta", "Perry", "Psychology", 3.1),
-                new Master("Jeff", "Winger", "Law", 3.4)
-        };
+//        Student students[] = {
+//                new Student("Britta", "Perry", "Psychology", 3.1),
+//                new Master("Jeff", "Winger", "Law", 3.4)
+//        };
+//
+//        for (Student student : students) {
+//            student.withdrawScholarship();
+//        }
 
-        for (Student student : students) {
-            student.withdrawScholarship();
-        }
+        /* Car, Engine, Driver classes */
+        Engine priusEngine = new Engine("Toyota", 103);
+        Driver priusDriver = new Driver("Walter White", 51, 33);
+        Car prius = new Car("Toyota", "Compact", 1480.0, priusEngine, priusDriver);
+
+        prius.start();
+        prius.turnLeft();
+        prius.turnRight();
+        prius.stop();
+
+        System.out.println(prius.toString());
     }
 
     static int printRange(int rangeStart, int rangeEnd) {
