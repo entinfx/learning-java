@@ -171,20 +171,46 @@ public class App {
 //        }
 
         /* Bank Account ('this' keyword) */
-        BankAccount jensenHuangAccount = new BankAccount("Jensen Huang", 76_000_000_000.88);
-        BankAccount samAltmanAccount = new BankAccount("Sam Altman", 105_000_000_000.02);
+//        BankAccount jensenHuangAccount = new BankAccount("Jensen Huang", 76_000_000_000.88);
+//        BankAccount samAltmanAccount = new BankAccount("Sam Altman", 105_000_000_000.02);
+//
+//        System.out.println(jensenHuangAccount.toString());
+//        System.out.println(samAltmanAccount.toString());
+//
+//        System.out.println("The richer of the two is " + jensenHuangAccount.compareWith(samAltmanAccount).toString());
+//
+//        jensenHuangAccount.deposit(40_000_000_000.0);
+//
+//        System.out.println(jensenHuangAccount.toString());
+//        System.out.println(samAltmanAccount.toString());
+//
+//        System.out.println("The richer of the two is " + jensenHuangAccount.compareWith(samAltmanAccount).toString());
 
-        System.out.println(jensenHuangAccount.toString());
-        System.out.println(samAltmanAccount.toString());
+        /* Passing objects to methods: Counter */
+        Counter counter = new Counter();
 
-        System.out.println("The richer of the two is " + jensenHuangAccount.compareWith(samAltmanAccount).toString());
+        System.out.println("Counter value before incrementing: " + counter.value);
 
-        jensenHuangAccount.deposit(40_000_000_000.0);
+        incrementCounter(counter);
 
-        System.out.println(jensenHuangAccount.toString());
-        System.out.println(samAltmanAccount.toString());
+        System.out.println("Counter value after incrementing: " + counter.value);
 
-        System.out.println("The richer of the two is " + jensenHuangAccount.compareWith(samAltmanAccount).toString());
+        // 'counter' reference itself is passed by value, therefore it's copied into the method and cannot be mutated by
+        // the method
+        resetCounter(counter);
+
+        System.out.println("Counter value after resetting: " + counter.value);
+
+    }
+
+    static void incrementCounter(Counter counter) {
+        counter.value++;
+    }
+
+    static void resetCounter(Counter counter) {
+        // 'counter' is a copy of the passed reference. As soon as this method returns, garbage collector will remove
+        // the newly created object from memory, and the local copy of the 'counter' reference will get deleted.
+        counter = new Counter();
     }
 
     static int printRange(int rangeStart, int rangeEnd) {
