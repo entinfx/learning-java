@@ -126,49 +126,65 @@ public class App {
 //        }
 
         /* Product, Category, Cart, User classes */
-        Product[] consoleProducts = {
-                new Product("Nintendo Switch OLED", 400.0, 10.0),
-                new Product("Sony PlayStation 5 Slim", 499.99, 9.5),
-                new Product("Xbox Series X", 499.99, 7.0)
-        };
+//        Product[] consoleProducts = {
+//                new Product("Nintendo Switch OLED", 400.0, 10.0),
+//                new Product("Sony PlayStation 5 Slim", 499.99, 9.5),
+//                new Product("Xbox Series X", 499.99, 7.0)
+//        };
+//
+//        Product[] smartphoneProducts = {
+//                new Product("iPhone X", 1149.0, 10.0),
+//                new Product("iPhone 11", 999.0, 9.0),
+//                new Product("iPhone 17 Pro", 1200.0, 9.5)
+//        };
+//
+//        Product[] gameProducts = {
+//                new Product("League of Legends", 0.0, 2.5),
+//                new Product("Valorant", 0.0, 8.5),
+//                new Product("Red Dead Redemption", 20.0, 9.0)
+//        };
+//
+//        Category[] categories = {
+//                new Category("Consoles", consoleProducts),
+//                new Category("Smartphones", smartphoneProducts),
+//                new Category("Games", gameProducts)
+//        };
+//
+//        Cart cartFelix = new Cart(consoleProducts);
+//        Cart cartHayley = new Cart(smartphoneProducts);
+//        Cart cartTaylor = new Cart(gameProducts);
+//
+//        User users[] = {
+//                new User("Felix", "ha76ajabn198ymz4", cartFelix),
+//                new User("Hayley", "G9uG0ja8fgDKymYy", cartHayley),
+//                new User("Taylor", "8HazaUaAN7aBB4J0", cartTaylor)
+//        };
+//
+//        // Product catalog:
+//        for (Category category : categories) {
+//            category.printProducts();
+//        }
+//
+//        // Users' purchases:
+//        for (User user : users) {
+//            user.printPurchases();
+//        }
 
-        Product[] smartphoneProducts = {
-                new Product("iPhone X", 1149.0, 10.0),
-                new Product("iPhone 11", 999.0, 9.0),
-                new Product("iPhone 17 Pro", 1200.0, 9.5)
-        };
+        /* Bank Account ('this' keyword) */
+        BankAccount jensenHuangAccount = new BankAccount("Jensen Huang", 76_000_000_000.88);
+        BankAccount samAltmanAccount = new BankAccount("Sam Altman", 105_000_000_000.02);
 
-        Product[] gameProducts = {
-                new Product("League of Legends", 0.0, 2.5),
-                new Product("Valorant", 0.0, 8.5),
-                new Product("Red Dead Redemption", 20.0, 9.0)
-        };
+        System.out.println(jensenHuangAccount.toString());
+        System.out.println(samAltmanAccount.toString());
 
-        Category[] categories = {
-                new Category("Consoles", consoleProducts),
-                new Category("Smartphones", smartphoneProducts),
-                new Category("Games", gameProducts)
-        };
+        System.out.println("The richer of the two is " + jensenHuangAccount.compareWith(samAltmanAccount).toString());
 
-        Cart cartFelix = new Cart(consoleProducts);
-        Cart cartHayley = new Cart(smartphoneProducts);
-        Cart cartTaylor = new Cart(gameProducts);
+        jensenHuangAccount.deposit(40_000_000_000.0);
 
-        User users[] = {
-                new User("Felix", "ha76ajabn198ymz4", cartFelix),
-                new User("Hayley", "G9uG0ja8fgDKymYy", cartHayley),
-                new User("Taylor", "8HazaUaAN7aBB4J0", cartTaylor)
-        };
+        System.out.println(jensenHuangAccount.toString());
+        System.out.println(samAltmanAccount.toString());
 
-        // Product catalog:
-        for (Category category : categories) {
-            category.printProducts();
-        }
-
-        // Users' purchases:
-        for (User user : users) {
-            user.printPurchases();
-        }
+        System.out.println("The richer of the two is " + jensenHuangAccount.compareWith(samAltmanAccount).toString());
     }
 
     static int printRange(int rangeStart, int rangeEnd) {
