@@ -98,21 +98,31 @@ public class App {
 //        System.out.println(prius.toString());
 
         /* Animal classes */
-        Animal[] animals = {
-                new Cat("Whiskers"),
-                new Dog("Boris"),
-                new Bear("Barry")
+//        Animal[] animals = {
+//                new Cat("Whiskers"),
+//                new Dog("Boris"),
+//                new Bear("Barry")
+//        };
+//
+//        Vet vet = new Vet();
+//
+//        for (Animal animal : animals) {
+//            vet.treatAnimal(animal);
+//        }
+//
+//        for (Animal animal : animals) {
+//            animal.makeNoise();
+//            animal.eat();
+//        }
+
+        /* Shapes classes */
+        Shape[] shapes = {
+                new Circle("Red", 5.0, 0.0, 0.0),
+                new Rectangle("Green", 10.0, 15.0, 0.0, 0.0)
         };
 
-        Vet vet = new Vet();
-
-        for (Animal animal : animals) {
-            vet.treatAnimal(animal);
-        }
-
-        for (Animal animal : animals) {
-            animal.makeNoise();
-            animal.eat();
+        for (Shape shape : shapes) {
+            shape.draw();
         }
     }
 
