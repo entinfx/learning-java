@@ -86,16 +86,34 @@ public class App {
 //        }
 
         /* Car, Engine, Driver classes */
-        Engine priusEngine = new Engine("Toyota", 103);
-        Driver priusDriver = new Driver("Walter White", 51, 33);
-        Car prius = new Car("Toyota", "Compact", 1480.0, priusEngine, priusDriver);
+//        Engine priusEngine = new Engine("Toyota", 103);
+//        Driver priusDriver = new Driver("Walter White", 51, 33);
+//        Car prius = new Car("Toyota", "Compact", 1480.0, priusEngine, priusDriver);
+//
+//        prius.start();
+//        prius.turnLeft();
+//        prius.turnRight();
+//        prius.stop();
+//
+//        System.out.println(prius.toString());
 
-        prius.start();
-        prius.turnLeft();
-        prius.turnRight();
-        prius.stop();
+        /* Animal classes */
+        Animal[] animals = {
+                new Cat("Whiskers"),
+                new Dog("Boris"),
+                new Bear("Barry")
+        };
 
-        System.out.println(prius.toString());
+        Vet vet = new Vet();
+
+        for (Animal animal : animals) {
+            vet.treatAnimal(animal);
+        }
+
+        for (Animal animal : animals) {
+            animal.makeNoise();
+            animal.eat();
+        }
     }
 
     static int printRange(int rangeStart, int rangeEnd) {
