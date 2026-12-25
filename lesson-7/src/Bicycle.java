@@ -7,10 +7,11 @@ public class Bicycle extends Vehicle {
         this.gearsCount = gearsCount;
     }
 
-    @Override
-    public void print() {
-        super.print();
-
-        System.out.println("Gears count: " + this.gearsCount);
-    }
+    // Can no longer override since superclass' implementation is final.
+//    @Override
+//    public void print() {
+//        super.print();
+//
+//        System.out.println("Gears count: " + this.gearsCount);
+//    }
 }

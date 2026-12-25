@@ -226,13 +226,21 @@ public class App {
 //        }
 
         /* Vehicle, Bicycle classes ('super' keyword) */
-        Vehicle boat = new Vehicle("Boat");
-        Vehicle regularBicycle = new Bicycle("Regular bicycle", 12);
-        Bicycle mountainBicycle = new Bicycle("Mountain bicycle", 12);
+//        Vehicle boat = new Vehicle("Boat");
+//        Vehicle regularBicycle = new Bicycle("Regular bicycle", 12);
+//        Bicycle mountainBicycle = new Bicycle("Mountain bicycle", 12);
+//
+//        boat.print();
+//        regularBicycle.print();
+//        mountainBicycle.print();
 
-        boat.print();
-        regularBicycle.print();
-        mountainBicycle.print();
+        /* The 'final' keyword */
+//        MathConstants.Pi += 1.0; // cannot modify constant final value
+    }
+
+    static int cannotModifyParam(final int n) {
+        // Parameter 'n' is read-only since it's declared as 'final':
+        return /* ++ */n;
     }
 
     static void printCountdownRogue(int n) {

@@ -5,7 +5,7 @@ public class Vehicle {
         this.name = name;
     }
 
-    public void print() {
+    public final void print() {
         System.out.println("Vehicle " + name);
     }
 }
