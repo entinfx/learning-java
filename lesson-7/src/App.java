@@ -208,22 +208,31 @@ public class App {
 //        printCountdownRogue(128);
 
         // This method is fixed by adding a stopping point - an early return based on a numerical condition.
-        printCountdownTame(128);
+//        printCountdownTame(128);
+//
+//        // Create an Array object in the heap filled with 16 default 'null' slots. Store the reference to the array in
+//        // the local variable 'points' in the stack of the current method.
+//        Point[] points = new Point[16];
+//
+//        // Create each 'Point' object in the heap and overwrite with their references the empty 'null' slots of the
+//        // Array object created earlier in the heap. The 'points' reference still points to the array in heap which in
+//        // turn points to each Point object.
+//        for (int i = 0; i < points.length; i++) {
+//            points[i] = new Point(Math.random() * 128.0, Math.random() * 128.0);
+//        }
+//
+//        for (Point point : points) {
+//            System.out.printf("%.2f x %.2f \n", point.getX(), point.getY());
+//        }
 
-        // Create an Array object in the heap filled with 16 default 'null' slots. Store the reference to the array in
-        // the local variable 'points' in the stack of the current method.
-        Point[] points = new Point[16];
+        /* Vehicle, Bicycle classes ('super' keyword) */
+        Vehicle boat = new Vehicle("Boat");
+        Vehicle regularBicycle = new Bicycle("Regular bicycle", 12);
+        Bicycle mountainBicycle = new Bicycle("Mountain bicycle", 12);
 
-        // Create each 'Point' object in the heap and overwrite with their references the empty 'null' slots of the
-        // Array object created earlier in the heap. The 'points' reference still points to the array in heap which in
-        // turn points to each Point object.
-        for (int i = 0; i < points.length; i++) {
-            points[i] = new Point(Math.random() * 128.0, Math.random() * 128.0);
-        }
-
-        for (Point point : points) {
-            System.out.printf("%.2f x %.2f \n", point.getX(), point.getY());
-        }
+        boat.print();
+        regularBicycle.print();
+        mountainBicycle.print();
     }
 
     static void printCountdownRogue(int n) {
