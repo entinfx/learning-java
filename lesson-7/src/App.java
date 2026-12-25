@@ -187,20 +187,53 @@ public class App {
 //        System.out.println("The richer of the two is " + jensenHuangAccount.compareWith(samAltmanAccount).toString());
 
         /* Passing objects to methods: Counter */
-        Counter counter = new Counter();
+//        Counter counter = new Counter();
+//
+//        System.out.println("Counter value before incrementing: " + counter.value);
+//
+//        incrementCounter(counter);
+//
+//        System.out.println("Counter value after incrementing: " + counter.value);
+//
+//        // 'counter' reference itself is passed by value, therefore it's copied into the method and cannot be mutated by
+//        // the method
+//        resetCounter(counter);
+//
+//        System.out.println("Counter value after resetting: " + counter.value);
 
-        System.out.println("Counter value before incrementing: " + counter.value);
+        /* Stack, Heap, StackOverflowError */
+        // This errors out, because we're adding method calls and the local variable to the stack infinitely w/o a
+        // stopping point. The stack has a fixed size and quickly overflows.
+        //
+//        printCountdownRogue(128);
 
-        incrementCounter(counter);
+        // This method is fixed by adding a stopping point - an early return based on a numerical condition.
+        printCountdownTame(128);
 
-        System.out.println("Counter value after incrementing: " + counter.value);
+        // Create an Array object in the heap filled with 16 default 'null' slots. Store the reference to the array in
+        // the local variable 'points' in the stack of the current method.
+        Point[] points = new Point[16];
 
-        // 'counter' reference itself is passed by value, therefore it's copied into the method and cannot be mutated by
-        // the method
-        resetCounter(counter);
+        // Create each 'Point' object in the heap and overwrite with their references the empty 'null' slots of the
+        // Array object created earlier in the heap. The 'points' reference still points to the array in heap which in
+        // turn points to each Point object.
+        for (int i = 0; i < points.length; i++) {
+            points[i] = new Point(Math.random() * 128.0, Math.random() * 128.0);
+        }
 
-        System.out.println("Counter value after resetting: " + counter.value);
+        for (Point point : points) {
+            System.out.printf("%.2f x %.2f \n", point.getX(), point.getY());
+        }
+    }
 
+    static void printCountdownRogue(int n) {
+        printCountdownRogue(n - 1);
+    }
+
+    static void printCountdownTame(int n) {
+        if (n <= 0) return;
+
+        printCountdownTame(n - 1);
     }
 
     static void incrementCounter(Counter counter) {
