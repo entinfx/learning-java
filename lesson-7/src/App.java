@@ -76,11 +76,13 @@ public class App {
 //        printRange(9, 0);
 
         /* Inheritance: Bachelor and Master */
-//        Student students[] = {
-//                new Student("Britta", "Perry", "Psychology", 3.1),
-//                new Master("Jeff", "Winger", "Law", 3.4)
-//        };
-//
+        Student students[] = {
+                new Student("Britta", "Perry", "Psychology", 3.1),
+                new Master("Jeff", "Winger", "Law", 3.4)
+        };
+
+        System.out.println("Total number of students: " + Student.count);
+
 //        for (Student student : students) {
 //            student.withdrawScholarship();
 //        }

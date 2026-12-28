@@ -1,4 +1,6 @@
 public class Student {
+    public static int count = 0;
+
     protected String firstName;
     protected String lastName;
     protected String department;
@@ -9,6 +11,8 @@ public class Student {
         this.lastName = lastName;
         this.department = department;
         this.gpa = gpa;
+
+        count++;
     }
 
     public double withdrawScholarship() {
