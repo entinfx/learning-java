@@ -1,3 +1,5 @@
+package flowers;
+
 public class Flower {
     public static int count = 0;
 
@@ -11,5 +13,9 @@ public class Flower {
         this.price = price;
 
         count++;
+    }
+
+    public double getPrice() {
+        return this.price;
     }
 }
