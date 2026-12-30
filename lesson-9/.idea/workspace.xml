@@ -5,6 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="dae77bf9-11f7-4b03-b855-f2c693f8ed62" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../lesson-10/src/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lesson-10/src/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lesson-10/src/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lesson-10/src/printables/Book.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lesson-10/src/Magazine.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lesson-10/src/printables/Magazine.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lesson-10/src/Printable.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lesson-10/src/printables/Printable.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />

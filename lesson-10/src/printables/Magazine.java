@@ -1,3 +1,5 @@
+package printables;
+
 public class Magazine implements Printable {
     private String title;
 
@@ -14,6 +16,6 @@ public class Magazine implements Printable {
     }
 
     public void print() {
-        System.out.println("Class 'Magazine' implements interface 'Printable'");
+        System.out.println("Class 'printables.Magazine' implements interface 'printables.Printable'");
     }
 }
