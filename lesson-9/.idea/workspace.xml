@@ -1,9 +1,137 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="ProjectId" id="3O69QrHoOknxISdmzMOgN2HLS5E" />
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;last_opened_file_path&quot;: &quot;/run/media/entin/KINGSTON/Developer/learning/java&quot;
+  <component name="ChangeListManager">
+    <list default="true" id="dae77bf9-11f7-4b03-b855-f2c693f8ed62" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../lesson-9-old/.idea/lesson-9-old.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/lesson-9.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lesson-8/src/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lesson-8/src/App.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lesson-8/src/books/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/books/Book.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lesson-8/src/books/EBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/books/EBook.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../lesson-8/src/points/Point.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/points/Point.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.194513976593316" />
+      <entry key="MS500" value="2.0183380553480355" />
+      <entry key="S2" value="2.7177023720963205" />
+      <entry key="S5" value="3.7321794992148463" />
+      <entry key="S10" value="5.182367893909098" />
+      <entry key="S30" value="7.2857950583473645" />
+      <entry key="S60" value="8.069913054710772" />
+      <entry key="M2" value="8.515000370643602" />
+      <entry key="M5" value="8.800972021750429" />
+      <entry key="M10" value="8.89962721239781" />
+      <entry key="M15" value="8.93289239210294" />
+      <entry key="M30" value="8.96634959172201" />
+      <entry key="H1" value="8.983150570176534" />
+      <entry key="H2" value="8.991569219315048" />
+      <entry key="H4" value="8.995783092043528" />
+      <entry key="D1" value="8.99929697112809" />
+      <entry key="W1" value="8.999899562138328" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8245997800779844" />
+      <entry key="MS500" value="1.5298119998733857" />
+      <entry key="S2" value="2.4347580261530215" />
+      <entry key="S5" value="3.5685723040050488" />
+      <entry key="S10" value="5.07296274414601" />
+      <entry key="S30" value="7.236922285702311" />
+      <entry key="S60" value="8.043236512700858" />
+      <entry key="M2" value="8.501032792671873" />
+      <entry key="M5" value="8.795224157740703" />
+      <entry key="M10" value="8.896725616159932" />
+      <entry key="M15" value="8.930951781825819" />
+      <entry key="M30" value="8.965376163742748" />
+      <entry key="H1" value="8.982663072378188" />
+      <entry key="H2" value="8.991325274075106" />
+      <entry key="H4" value="8.995661070289705" />
+      <entry key="D1" value="8.999276627340842" />
+      <entry key="W1" value="8.999896655715732" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 2
+}]]></component>
+  <component name="ProjectId" id="3OBkJvkbmBWfMv0eYHMoHkJSAtw" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/run/media/entin/KINGSTON/Developer/learning/java/lesson-9/src/points",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/run/media/entin/KINGSTON/Developer/learning/java/lesson-9/src/Main.java"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/points" />
+      <recent name="$PROJECT_DIR$/src/books" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dae77bf9-11f7-4b03-b855-f2c693f8ed62" name="Changes" comment="" />
+      <created>1798624283176</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798624283176</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
 </project>
