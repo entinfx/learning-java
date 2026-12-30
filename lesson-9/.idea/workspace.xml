@@ -1,19 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="dae77bf9-11f7-4b03-b855-f2c693f8ed62" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../lesson-9-old/.idea/lesson-9-old.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/lesson-9.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/App.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../lesson-8/src/App.java" beforeDir="false" afterPath="$PROJECT_DIR$/../lesson-8/src/App.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../lesson-8/src/books/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/books/Book.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../lesson-8/src/books/EBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/books/EBook.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../lesson-8/src/points/Point.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/points/Point.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,8 +94,12 @@
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "/run/media/entin/KINGSTON/Developer/learning/java/lesson-9/src/points",
+    "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "/run/media/entin/KINGSTON/Developer/learning/java/lesson-9/src/Main.java"
   }
