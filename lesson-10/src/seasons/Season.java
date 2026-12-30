@@ -1,3 +1,5 @@
+package seasons;
+
 public enum Season {
     WINTER(-12.3),
     SPRING(10.8),
